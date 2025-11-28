@@ -1,0 +1,101 @@
+===== Auto Clicker User Manual =====
+
+【Program Overview】
+Auto Clicker is a tool for automating mouse click operations, allowing you to set click positions and click frequencies, and supports control through buttons and custom hotkeys.
+
+Note: The dist folder contains the executable program (dianjiqi.exe), which users can run directly to use the program functions.
+
+【Main Features】
+1. Auto Clicking - Automatically perform mouse clicks at specified positions according to set time intervals
+2. Position Selection - Visually select click target positions
+3. Frequency Setting - Customize click interval time (1-5000 milliseconds)
+4. Hotkey Control - Support custom and preset hotkey operations
+5. Security Monitoring - Built-in program integrity check mechanism
+
+【Key Operation Instructions】
+
+I. Preset Hotkey (Emergency Stop):
+- Delete key: Immediately stop auto-clicking
+
+II. Custom Hotkey Binding:
+The program supports binding custom hotkeys for the following operations:
+1. Start Clicking - Start auto-clicking function
+2. Pause/Continue - Pause or continue started clicking operation
+3. Stop Clicking - Stop currently executing clicking operation
+
+【Custom Hotkey Setting Method】
+1. Find the corresponding operation in the "Key Binding Settings" area of the interface
+2. Click the "Bind" button
+3. Select key combinations in the pop-up keyboard distribution map (Ctrl/Shift/Alt modifier keys can be used)
+4. After successful binding, the currently bound hotkey will be displayed on the interface
+5. To clear all bindings, click the "Clear All Bindings" button
+
+【Usage Process】
+1. Select Click Position:
+   - Click the "Select Position" button
+   - Move the mouse to the target position according to the prompt
+   - The program will automatically capture and display the selected coordinates
+
+2. Set Click Interval:
+   - Set click interval time (1-5000 milliseconds) via input box or slider
+   - You can use preset buttons to quickly select common intervals (10ms, 50ms, 100ms, 200ms)
+
+3. Start Clicking:
+   - Click the "Start" button or use the bound start hotkey
+   - The interface status will display "Running" and current click count
+
+4. Pause/Continue Clicking:
+   - Click the "Pause" button or use the bound pause hotkey to pause clicking
+   - Click the "Continue" button again or use the same hotkey to resume clicking
+
+5. Stop Clicking:
+   - Click the "Stop" button or use the bound stop hotkey
+   - Or use the preset emergency stop hotkey (Delete)
+
+【Notes】
+1. Please ensure the program window remains open during use
+2. Clicker operations are not supported when the target window is minimized, please ensure the target window remains visible
+3. During clicking, please do not move the mouse near the selected click position to avoid affecting click accuracy
+4. Excessively high click frequency may affect system performance, please set click intervals reasonably
+5. If you encounter a keyboard library unavailable prompt, the hotkey function cannot be used
+6. The program stores configuration information in the user application data directory
+
+【Safety Tips】
+1. The program includes a security monitoring mechanism that performs security verification before starting clicking
+2. If abnormal conditions are detected, please use with caution
+3. Do not use it in games or other scenarios where automated operations are prohibited
+
+【Legal Disclaimer】
+
+**Usage Restrictions and Disclaimer**
+
+1. **Personal Development and Learning Use Only**: This tool is intended solely for personal development, testing, and learning purposes. Commercial use or any illegal activities are strictly prohibited.
+
+2. **Prohibition of Illegal Use**: It is strictly forbidden to use this tool for any activities that violate laws, regulations, game rules, service terms, or moral standards, including but not limited to:
+   - Automated scripts or cheating in online games
+   - Unauthorized website access or data scraping
+   - Interfering with others' normal use of computers or network services
+   - Any form of malware or virus distribution
+
+3. **User Responsibility**: All consequences arising from the use of this tool shall be borne by the user. The author assumes no direct or indirect responsibility.
+
+4. **Intellectual Property Protection**: All code, documentation, and resources of this tool are protected by intellectual property laws. Without authorization, reproduction, modification, distribution, or commercial use is prohibited.
+
+5. **Risk Warning**: Auto-clicking tools may be falsely reported as malicious programs by some security software. Please assess the risks before use.
+
+6. **Compliance Use**: Users are responsible for ensuring that their use complies with the laws and regulations of their region and the service terms of relevant platforms.
+
+**By using this tool, you agree to comply with all the above terms and conditions.**
+
+【Emergency Stop Instructions】
+In any situation, you can use the following hotkey to immediately stop auto-clicking:
+- Delete key
+
+【Supported Platforms】
+This program is developed based on Windows API and only supports running on Windows operating systems:
+- Windows 7 and above versions
+- Windows Server 2008 R2 and above versions
+
+Note: The program uses Windows-specific GUI and system calls and cannot run on macOS, Linux or other non-Windows platforms.
+
+The above is the complete user manual for Auto Clicker. Please refer to this document again if you encounter any problems.

@@ -1,0 +1,6 @@
+pyautogui==0.9.53
+Pillow==9.5.0
+pyinstaller==5.13.0
+pywin32==307
+keyboard==0.13.5
+pygetwindow==0.0.9
